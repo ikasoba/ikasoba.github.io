@@ -1,6 +1,7 @@
 ---
 layout: NormalPage.tsx
 title: 近況と今年
+timestamp: 2026/12/06
 ---
 
 <script>

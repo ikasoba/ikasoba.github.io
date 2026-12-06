@@ -262,3 +262,7 @@ footer {
   }
 }
 
+.warn-box {
+  border: solid 0.125rem yellow;
+  padding: 1rem;
+}
