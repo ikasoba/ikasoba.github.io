@@ -3,7 +3,7 @@ import PreactPlugin from "dejamu/plugins/preact/mod.ts";
 import MarkdownPlugin from "dejamu/plugins/md/mod.ts";
 import HljsPlugin from "dejamu/plugins/md/hljs/mod.ts";
 import PostCssPlugin from "dejamu/plugins/postcss/mod.ts";
-import cssnano from "npm:cssnano";
+import cssnano from "npm:cssnano@9";
 import autoprefixer from "npm:autoprefixer";
 import { XmlPlugin } from "dejamu/plugins/xml/mod.ts";
 
